@@ -2,7 +2,7 @@
 
 CLICK THE VIDEO ABOVE TO PLAY THE VIDEO!!!
 
-[![HTQRSC Map Trailer](https://github.com/user-attachments/assets/961649a4-ec53-4586-803c-845ff23ae167)](https://www.youtube.com/watch?v=tXIhkYjYgWg "HTQRSC Map Trailer")
+[![HTQRSC Map Trailer](https://github.com/user-attachments/assets/961649a4-ec53-4586-803c-845ff23ae167)](https://www.youtube.com/watch?v=dPZAY-Ze7tc(https://youtu.be/dPZAY-Ze7tc)"HTQRSC Map Trailer")
 
 TRAILER FOR THE MAP (CLICK TO PLAY)
 
