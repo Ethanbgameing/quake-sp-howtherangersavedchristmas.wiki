@@ -1,4 +1,4 @@
-[!(http://img.youtube.com/vi/tXIhkYjYgWg/0.jpg)](http://www.youtube.com/watch?v=tXIhkYjYgWg"HTQRSC Walkthrough")
+(http://img.youtube.com/vi/tXIhkYjYgWg/0.jpg)](http://www.youtube.com/watch?v=tXIhkYjYgWg"HTQRSC Walkthrough")
 
 A Gallery/Collection of different Screengrabs from Various Angles:
 ![sp_howthequakerangersavedchristmas_2024-12-17_13-27-44](https://github.com/user-attachments/assets/8a30c53e-fe55-42d5-bf4b-e73f2d249601)
