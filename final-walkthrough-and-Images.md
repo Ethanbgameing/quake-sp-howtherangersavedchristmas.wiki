@@ -1,4 +1,8 @@
 [![HTQRSC Walkthrough](https://img.youtube.com/vi/tXIhkYjYgWg/0.jpg)](https://www.youtube.com/watch?v=tXIhkYjYgWg "HTQRSC Walkthrough")
+CLICK THE VIDEO ABOVE TO PLAY THE VIDEO!!!
+
+[HTQRSC v1.0 Trailer](https://img.youtube.com/vi/dPZAY-Ze7tc/0.jpg)](https://www.youtube.com/watch?v=dPZAY-Ze7tc "HTQRSC v1.0 Trailer")
+TRAILER FOR THE MAP (CLICK TO PLAY)
 
 A Gallery/Collection of different Screengrabs from Various Angles:
 ![sp_howthequakerangersavedchristmas_2024-12-17_13-27-44](https://github.com/user-attachments/assets/8a30c53e-fe55-42d5-bf4b-e73f2d249601)
